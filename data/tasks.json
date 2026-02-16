@@ -1,0 +1,366 @@
+[
+  {
+    "id": "edge-ai-blog",
+    "title": "Génération Article: Edge AI Réseau",
+    "description": "Recherche sur les NPU dans les AP pour l'optimisation radio dynamique et rédaction d'un article de blog.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "Edge AI",
+      "Network"
+    ],
+    "createdAt": 1770004468000,
+    "updatedAt": 1770004468000
+  },
+  {
+    "id": "wifi-2026",
+    "title": "Recherche Wifi - Tendances 2026",
+    "description": "Analyse du Wifi 7, Wifi 8 et de l’AFC pour Wifirst.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Wifi",
+      "R&D"
+    ],
+    "createdAt": 1769993465297,
+    "updatedAt": 1769993465297
+  },
+  {
+    "id": "ia-2026",
+    "title": "Recherche IA - Tendances 2026",
+    "description": "Analyse des agents autonomes, SLM et Edge AI pour David.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "IA",
+      "R&D"
+    ],
+    "createdAt": 1770014290000,
+    "updatedAt": 1770014290000
+  },
+  {
+    "id": "live-mode",
+    "title": "Implémentation Polling Live Tasks",
+    "description": "Mise en place du rafraîchissement auto (3s) du TaskBoard.",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Dashboard",
+      "Live"
+    ],
+    "createdAt": 1770014840000,
+    "updatedAt": 1770014840000
+  },
+  {
+    "id": "892phq",
+    "title": "Test Live Refresh 🚀",
+    "description": "Vérification finale du polling 3s",
+    "status": "Done",
+    "priority": "High",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1769993876679,
+    "updatedAt": 1769993876679
+  },
+  {
+    "id": "sftf5p",
+    "title": "Refonte UI Dashboard (Bento Style)",
+    "description": "Nouvelle structure en grille avec zone d’activité centrale et TaskBoardMini.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "UI",
+      "Dashboard",
+      "Bento"
+    ],
+    "createdAt": 1769994016694,
+    "updatedAt": 1769994016694
+  },
+  {
+    "id": "j2m3e",
+    "title": "Optimisation UX Dashboard",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1769994104225,
+    "updatedAt": 1769994185304
+  },
+  {
+    "id": "opti-widget-claude",
+    "title": "Optimisation Widget Claude",
+    "description": "Intégration Bento, suppression des bordures redondantes et amélioration visuelle des quotas.",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "Jean-Claude",
+    "tags": [
+      "UI",
+      "Dashboard",
+      "Claude"
+    ],
+    "createdAt": 1769994468608,
+    "updatedAt": 1769994509522
+  },
+  {
+    "id": "opti-widget-activity",
+    "title": "Optimisation Widget Activity",
+    "description": "Refonte du style de l’ActivityFeed pour supprimer l’effet 'bloc dans un bloc', harmonisation avec le QuotaMonitor (design plat, typographie épurée) et fluidification visuelle.",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "Jean-Claude",
+    "tags": [
+      "UI",
+      "Dashboard",
+      "Activity"
+    ],
+    "createdAt": 1770014840000,
+    "updatedAt": 1770014840001
+  },
+  {
+    "id": "gebm",
+    "title": "Mise à jour Mémoire & Système de Suivi",
+    "description": "Enregistrement des nouvelles règles de suivi et des avancées du dashboard dans la mémoire long-terme.",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Mémoire",
+      "Système"
+    ],
+    "createdAt": 1769994755905,
+    "updatedAt": 1769994755905
+  },
+  {
+    "id": "opti-mobile",
+    "title": "Optimisation Mobile Dashboard",
+    "description": "Adaptation de la grille Bento, redimensionnement des widgets et ajustements typographiques pour les écrans mobiles.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "UI",
+      "Mobile",
+      "Dashboard"
+    ],
+    "createdAt": 1770022200005,
+    "updatedAt": 1770022200005
+  },
+  {
+    "id": "art-wifi7-deep",
+    "title": "Deep Article: Wi-Fi 7 & MLO",
+    "description": "Recherche approfondie et rédaction de l'article avec 4 illustrations IA.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "Wifi",
+      "Deep"
+    ],
+    "createdAt": 1770022200000,
+    "updatedAt": 1770022200000
+  },
+  {
+    "id": "art-edge-ai-deep",
+    "title": "Deep Article: Edge AI Réseau",
+    "description": "Recherche approfondie et rédaction de l'article avec 4 illustrations IA.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "IA",
+      "Deep"
+    ],
+    "createdAt": 1770022200001,
+    "updatedAt": 1770022200001
+  },
+  {
+    "id": "art-pqc-deep",
+    "title": "Deep Article: Crypto Post-Quantique",
+    "description": "Recherche approfondie et rédaction de l'article avec 4 illustrations IA.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "Sécurité",
+      "Deep"
+    ],
+    "createdAt": 1770022200002,
+    "updatedAt": 1770022200002
+  },
+  {
+    "id": "art-obs-deep",
+    "title": "Deep Article: Observabilité 2026",
+    "description": "Recherche approfondie et rédaction de l'article avec 4 illustrations IA.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "Monitoring",
+      "Deep"
+    ],
+    "createdAt": 1770022200003,
+    "updatedAt": 1770022200003
+  },
+  {
+    "id": "art-5g-deep",
+    "title": "Deep Article: 5G Privée vs Wi-Fi 7",
+    "description": "Recherche approfondie et rédaction de l'article avec 4 illustrations IA.",
+    "status": "Done",
+    "priority": "High",
+    "owner": "Jean-Claude",
+    "tags": [
+      "Blog",
+      "5G",
+      "Deep"
+    ],
+    "createdAt": 1770022200004,
+    "updatedAt": 1770025653000
+  },
+  {
+    "id": "25ddfc69",
+    "title": "Amélioration ChatView: Timestamps",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770028428233,
+    "updatedAt": 1770028428234
+  },
+  {
+    "id": "3a8a37f9",
+    "title": "Optimisation Suivi Jean-Claude Monitor",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770028428282,
+    "updatedAt": 1770028428283
+  },
+  {
+    "id": "23c270bc",
+    "title": "Correction liens images & métadonnées blog",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770028462818,
+    "updatedAt": 1770028462818
+  },
+  {
+    "id": "39a0ec25",
+    "title": "Audit et fix complet des images blog",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770028706197,
+    "updatedAt": 1770028706199
+  },
+  {
+    "id": "3671b9f7",
+    "title": "Refonte du design des blocs de code",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770029041704,
+    "updatedAt": 1770029041705
+  },
+  {
+    "id": "2f17398f",
+    "title": "Synchronisation Firestore (Bypass Rules)",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770029871858,
+    "updatedAt": 1770029914319
+  },
+  {
+    "id": "d03912d1",
+    "title": "Nettoyage final articles Firestore",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770029914370,
+    "updatedAt": 1770029914370
+  },
+  {
+    "id": "b9ea6ad1",
+    "title": "Nettoyage et Synchro Firestore Automatisés",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770030092974,
+    "updatedAt": 1770030092974
+  },
+  {
+    "id": "f25b6ff6",
+    "title": "Rédaction article blog : IA & Dev",
+    "description": "Rédaction d'un deep dive de 1500+ mots sur l'évolution du métier de développeur face à l'IA, génération d'illustrations et déploiement.",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [
+      "Blog",
+      "IA",
+      "Deep"
+    ],
+    "createdAt": 1770030932297,
+    "updatedAt": 1770030999999
+  },
+  {
+    "id": "1a38aa5e",
+    "title": "Article Retail & Wi-Fi Alimentaire",
+    "description": "",
+    "status": "In Progress",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770040189454,
+    "updatedAt": 1770101366470
+  },
+  {
+    "id": "cce5755a",
+    "title": "Étude de marché & Business Plan PDA",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770042041443,
+    "updatedAt": 1770057596285
+  },
+  {
+    "id": "708a5df1",
+    "title": "Étude de marché & Business Plan PDA",
+    "description": "",
+    "status": "Done",
+    "priority": "Medium",
+    "owner": "David",
+    "tags": [],
+    "createdAt": 1770042103618,
+    "updatedAt": 1770042103619
+  }
+]

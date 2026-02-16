@@ -1,6 +1,6 @@
-# Léon Monitor 🕶️
+# Jean-Claude Monitor 🕶️
 
-Tableau de bord de surveillance pour Léon (Agent IA personnel).
+Tableau de bord de surveillance pour Jean-Claude (Agent IA personnel).
 
 ## Fonctionnalités
 - État du système en temps réel

@@ -70,7 +70,7 @@ export function FloatingMic() {
       if (!res.ok) throw new Error('API request failed');
 
       const data = await res.json();
-      // Logic for Leon to process the text could go here
+      // Logic for Jean-Claude to process the text could go here
       // For now, we'll use the browser's TTS for feedback
       speakResponse(data.response);
     } catch (error: any) {

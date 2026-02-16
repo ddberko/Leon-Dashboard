@@ -81,7 +81,7 @@ export function LogsList({ logs }: LogsListProps) {
   };
 
   return (
-    <ScrollArea className="h-[400px]">
+    <ScrollArea className="h-full">
       <div className="space-y-2">
         {logs.map((log) => (
           <div key={log.id} className="border rounded-lg p-3 hover:bg-muted/50 transition-colors">

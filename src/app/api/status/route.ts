@@ -1,21 +1,20 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getHealth, getStatus, getClaudeStats, getClaudeSessions } from '@/lib/gateway';
+import { getHealth, getClaudeStats, getClaudeSessions } from '@/lib/gateway';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(_request: NextRequest) {
   try {
     const health = await getHealth();
-    const status = await getStatus();
     const claudeStats = await getClaudeStats();
     const claudeSessions = await getClaudeSessions();
 
-    if (!health && !status) {
+    if (!health) {
       throw new Error('Gateway unreachable');
     }
 
-    const sessionCount = health?.sessions?.count ?? status?.sessions?.count ?? 0;
-    const agents = health?.agents || status?.agents || [];
+    const sessionCount = health?.sessions?.count ?? 0;
+    const agents = health?.agents || [];
 
     const channels = health?.channels || {};
     const channelList = Object.entries(channels).map(([name, val]: [string, any]) => ({
@@ -25,12 +24,35 @@ export async function GET(_request: NextRequest) {
     }));
 
     // Merge quotas
-    let finalQuotas = health?.quotas || status?.quotas || null;
+    let finalQuotas = health?.quotas || null;
     
     if (claudeStats) {
       if (!finalQuotas) finalQuotas = {};
       const today = new Date().toISOString().split('T')[0];
-      const todayActivity = claudeStats.dailyActivity?.find((a: any) => a.date === today);
+      
+      // Improve daily activity detection
+      let todayActivity = claudeStats.dailyActivity?.find((a: any) => a.date === today);
+      
+      // Fallback: if cache is slightly stale (from yesterday), try to estimate from history file
+      if (!todayActivity) {
+        try {
+          const { execSync } = require('child_process');
+          // Approximate message count by counting entries in history.jsonl for today
+          const startOfDay = new Date();
+          startOfDay.setHours(0, 0, 0, 0);
+          const startTs = startOfDay.getTime();
+          
+          // Count lines in history file that match today's timestamp
+          const historyPath = '/Users/davidberkowicz/.claude/history.jsonl';
+          const count = parseInt(execSync(`grep -c '"timestamp":${startTs.toString().slice(0, 5)}' ${historyPath} 2>/dev/null || echo "0"`).toString().trim());
+          
+          if (count > 0) {
+            todayActivity = { messageCount: count };
+          }
+        } catch (e) {
+          console.error('Failed to estimate today activity:', e);
+        }
+      }
       
       // Combined Claude Code quota with dual stats
       finalQuotas['claude-code'] = {
@@ -62,7 +84,7 @@ export async function GET(_request: NextRequest) {
       claudeSessions: claudeSessions,
       agents: agents.map((a: any) => ({
         id: a.agentId || 'unknown',
-        name: a.agentId === 'main' ? 'Léon' : a.agentId,
+        name: a.agentId === 'main' ? 'Jean-Claude' : a.agentId,
         status: 'active',
         lastActive: a.sessions?.recent?.[0]?.updatedAt
           ? new Date(a.sessions.recent[0].updatedAt).toISOString()

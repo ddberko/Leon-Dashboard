@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getHealth, getSessions, getSessionPreview } from '@/lib/gateway';
+import { getHealth, getSessions, getSessionPreview, getClaudeSessions } from '@/lib/gateway';
 
 export const dynamic = 'force-dynamic';
 
@@ -26,13 +26,41 @@ function extractTitleFromPreview(items: any[]): string {
   for (let i = items.length - 1; i >= 0; i--) {
     const item = items[i];
     if (item.role === 'user' && item.text) {
-      // Clean up: remove system prefixes, trim
       let text = item.text.trim();
-      // Remove Telegram prefix like "[Telegram David..."
+      
+      // Handle OpenClaw Audio transcripts
+      if (text.includes('Transcript:')) {
+        const parts = text.split('Transcript:');
+        text = parts[parts.length - 1].trim();
+        // Remove quotes if any
+        text = text.replace(/^["'«](.*)["'»]$/, '$1');
+        // Remove "Voici une transcription de l'audio :"
+        text = text.replace(/^Voici une transcription de l'audio\s*:\s*/i, '');
+      }
+
+      // Remove OpenClaw prefixes/metadata
+      text = text.replace(/^\[Audio\]\s*User text:\s*/i, '');
       text = text.replace(/^\[Telegram[^\]]*\]\s*/i, '');
-      // Remove message_id tags
+      text = text.replace(/^\[iMessage[^\]]*\]\s*/i, '');
+      text = text.replace(/^\[Signal[^\]]*\]\s*/i, '');
+      text = text.replace(/^\[WhatsApp[^\]]*\]\s*/i, '');
       text = text.replace(/\[message_id:[^\]]*\]\s*/g, '');
-      if (text.length > 0) return text.slice(0, 120);
+      
+      text = text.trim();
+      
+      // If the message is very long (likely a sub-agent task or long prompt), 
+      // extract the first meaningful part.
+      if (text.length > 150 || text.includes('\n')) {
+        const firstLine = text.split('\n')[0].trim();
+        const firstSentence = firstLine.split(/[.!?]\s/)[0].trim();
+        text = firstSentence || firstLine;
+      }
+
+      if (text.length > 0) {
+        // Ensure it doesn't end with a colon or random char if truncated
+        if (text.length > 120) text = text.slice(0, 117) + '...';
+        return text;
+      }
     }
   }
   return '';
@@ -44,7 +72,23 @@ function extractLastActivity(items: any[]): string {
   
   if (last.call) {
     const call = Array.isArray(last.call) ? last.call[0] : last.call;
-    return `🔧 [Tool] ${call.name || 'calling tool...'}`;
+    const name = call.name || 'calling tool...';
+    let details = '';
+    
+    if (call.arguments) {
+      const args = call.arguments;
+      if (name === 'exec') {
+        details = args.command ? `: ${args.command}` : '';
+      } else if (name === 'read' || name === 'write' || name === 'edit') {
+        details = args.path ? `: ${args.path.split('/').pop()}` : '';
+      } else if (name === 'web_search') {
+        details = args.query ? `: ${args.query}` : '';
+      } else if (name === 'web_fetch') {
+        details = args.url ? `: ${args.url}` : '';
+      }
+    }
+    
+    return `🔧 ${name}${details}`.slice(0, 100);
   }
 
   if (!last?.text) {
@@ -52,9 +96,25 @@ function extractLastActivity(items: any[]): string {
     return '';
   }
   
-  const text = last.text.trim();
-  // Remove Telegram prefix for last activity too
-  const cleanText = text.replace(/^\[Telegram[^\]]*\]\s*/i, '').replace(/\[message_id:[^\]]*\]\s*/g, '');
+  let text = last.text.trim();
+  
+  // Clean up transcripts for activity too
+  if (text.includes('Transcript:')) {
+    const parts = text.split('Transcript:');
+    text = parts[parts.length - 1].trim();
+    text = text.replace(/^["'«](.*)["'»]$/, '$1');
+    text = text.replace(/^Voici une transcription de l'audio\s*:\s*/i, '');
+  }
+
+  const cleanText = text
+    .replace(/^\[Audio\]\s*User text:\s*/i, '')
+    .replace(/^\[Telegram[^\]]*\]\s*/i, '')
+    .replace(/^\[iMessage[^\]]*\]\s*/i, '')
+    .replace(/^\[Signal[^\]]*\]\s*/i, '')
+    .replace(/^\[WhatsApp[^\]]*\]\s*/i, '')
+    .replace(/\[message_id:[^\]]*\]\s*/g, '')
+    .trim();
+
   return cleanText.slice(0, 100);
 }
 
@@ -89,9 +149,10 @@ function determineStatus(session: any): SessionTask['status'] {
 
 export async function GET() {
   try {
-    const [health, sessionsData] = await Promise.all([
+    const [health, sessionsData, claudeSessions] = await Promise.all([
       getHealth(),
       getSessions(),
+      getClaudeSessions(),
     ]);
 
     if (!health && !sessionsData) throw new Error('Gateway unreachable');
@@ -112,6 +173,27 @@ export async function GET() {
     }
 
     const allTasks: SessionTask[] = [];
+
+    // Add Claude Standalone Sessions
+    if (Array.isArray(claudeSessions)) {
+      for (const cs of claudeSessions) {
+        if (!cs) continue;
+        allTasks.push({
+          id: `claude-${cs.pid}`,
+          title: cs.lastPrompt || 'Claude CLI',
+          status: cs.activity === 'Working' ? 'responding' : (cs.activity === 'Thinking' ? 'thinking' : 'idle'),
+          startedAt: new Date().toISOString(), // Fallback
+          updatedAt: new Date().toISOString(),
+          durationMs: 0,
+          model: 'Claude Code',
+          tokensUsed: 0,
+          sessionKey: cs.id,
+          lastActivity: `💻 Terminal [PID ${cs.pid}]`,
+          isSubAgent: false,
+          label: 'Claude Code',
+        });
+      }
+    }
 
     // Build tasks from sessions.list data + previews
     if (Array.isArray(sessions)) {
@@ -186,12 +268,28 @@ export async function GET() {
     const recentSubAgents = allTasks.filter(t => t.status === 'completed' && t.isSubAgent).slice(0, 5);
     const recentTasks = allTasks.filter(t => t.status === 'completed' && !t.isSubAgent).slice(0, 10);
 
+    // Calculate total tokens only for active tasks and sub-agents
+    const activeTokens = allTasks
+      .filter(t => t.status !== 'completed')
+      .reduce((sum, t) => sum + t.tokensUsed, 0);
+
     // Determine global state
     let globalStatus: 'idle' | 'thinking' | 'responding' | 'tools' = 'idle';
     if (activeTasks.some(t => t.status === 'responding')) globalStatus = 'responding';
     else if (activeTasks.some(t => t.status === 'thinking')) globalStatus = 'thinking';
 
+    // Simplified status for navbar indicator
+    const isWorking = activeTasks.length > 0 || activeSubAgents.length > 0;
+    const currentTask = activeTasks[0]?.title || activeSubAgents[0]?.label || activeSubAgents[0]?.title || null;
+
     return NextResponse.json({
+      // Simplified fields for navbar
+      isWorking,
+      activeSubagents: activeSubAgents.length,
+      currentTask,
+      gatewayStatus: health?.ok ? 'active' : 'inactive',
+      
+      // Detailed fields for dashboard
       activeTasks,
       activeSubAgents,
       recentSubAgents,
@@ -201,7 +299,7 @@ export async function GET() {
         active: activeTasks.length,
         activeSubAgents: activeSubAgents.length,
         completed: recentTasks.length,
-        totalTokens: allTasks.reduce((sum, t) => sum + t.tokensUsed, 0),
+        totalTokens: activeTokens,
       },
       timestamp: new Date().toISOString(),
     });

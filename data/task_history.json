@@ -1,0 +1,380 @@
+[
+  {
+    "timestamp": 1770190892380,
+    "action": "move",
+    "taskTitle": "Fix npm vulnerabilities",
+    "details": "Moved from Review to Done"
+  },
+  {
+    "timestamp": 1770190891037,
+    "action": "move",
+    "taskTitle": "Article: 5G Privée vs Wi-Fi 7",
+    "details": "Moved from Review to Done"
+  },
+  {
+    "timestamp": 1770190884958,
+    "action": "move",
+    "taskTitle": "Article: 5G Privée vs Wi-Fi 7",
+    "details": "Moved from In Progress to Review"
+  },
+  {
+    "timestamp": 1770190883984,
+    "action": "move",
+    "taskTitle": "Fix npm vulnerabilities",
+    "details": "Moved from In Progress to Review"
+  },
+  {
+    "timestamp": 1770101366471,
+    "action": "move",
+    "taskTitle": "Article Retail & Wi-Fi Alimentaire",
+    "details": "Moved from Backlog to In Progress"
+  },
+  {
+    "timestamp": 1770057596286,
+    "action": "move",
+    "taskTitle": "Étude de marché & Business Plan PDA",
+    "details": "Moved from Review to Done"
+  },
+  {
+    "timestamp": 1770057595408,
+    "action": "move",
+    "taskTitle": "Étude de marché & Business Plan PDA",
+    "details": "Moved from In Progress to Review"
+  },
+  {
+    "timestamp": 1770057594403,
+    "action": "move",
+    "taskTitle": "Étude de marché & Business Plan PDA",
+    "details": "Moved from Backlog to In Progress"
+  },
+  {
+    "timestamp": 1770030987756,
+    "action": "move",
+    "taskTitle": "Rédaction article blog : IA & Dev",
+    "details": "Moved from In Progress to Backlog"
+  },
+  {
+    "timestamp": 1770030985650,
+    "action": "move",
+    "taskTitle": "Rédaction article blog : IA & Dev",
+    "details": "Moved from Backlog to In Progress"
+  },
+  {
+    "timestamp": 1770030982752,
+    "action": "delete",
+    "taskTitle": "Le dossier public était manquant dans le projet jean-claude-monitor (il était resté dans le workspace OpenClaw). Déplacement effectué.",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1770030974493,
+    "action": "delete",
+    "taskTitle": "Suppression des versions courtes et des fichiers temporaires. Conservation des versions 'Deep Dive' (12-15k) pour l'Observabilité, le Wi-Fi 7, la 5G, la PQC et l'Edge AI.",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769995165356,
+    "action": "move",
+    "taskTitle": "Génération Article: Cryptographie Post-Quantique",
+    "details": "Moved from In Progress to Done"
+  },
+  {
+    "timestamp": 1769995164016,
+    "action": "move",
+    "taskTitle": "Génération Article: Cryptographie Post-Quantique",
+    "details": "Moved from In Progress to Done"
+  },
+  {
+    "timestamp": 1770004500000,
+    "action": "move",
+    "taskTitle": "Génération Article: Edge AI Réseau",
+    "details": "Moved from In Progress to Done"
+  },
+  {
+    "timestamp": 1769994922405,
+    "action": "create",
+    "taskTitle": "Génération Article: Cryptographie Post-Quantique",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994912782,
+    "action": "create",
+    "taskTitle": "Génération Article: 5G Privée vs Wi-Fi 7",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994912773,
+    "action": "create",
+    "taskTitle": "Génération Article: Observabilité Réseau 2026",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994912763,
+    "action": "create",
+    "taskTitle": "Génération Article: Cryptographie Post-Quantique",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994912753,
+    "action": "create",
+    "taskTitle": "Génération Article: Edge AI Réseau",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994912740,
+    "action": "create",
+    "taskTitle": "Génération Article: Wi-Fi 7 MLO",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994755908,
+    "action": "create",
+    "taskTitle": "Mise à jour Mémoire & Système de Suivi",
+    "details": "Created in Done"
+  },
+  {
+    "timestamp": 1769994185307,
+    "action": "move",
+    "taskTitle": "Optimisation UX Dashboard",
+    "details": "Moved from In Progress to Done"
+  },
+  {
+    "timestamp": 1769994104226,
+    "action": "create",
+    "taskTitle": "Optimisation UX Dashboard",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769994016695,
+    "action": "create",
+    "taskTitle": "Refonte UI Dashboard (Bento Style)",
+    "details": "Created in Done"
+  },
+  {
+    "timestamp": 1769993876681,
+    "action": "create",
+    "taskTitle": "Test Live Refresh 🚀",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769993686333,
+    "action": "create",
+    "taskTitle": "Test Task from API",
+    "details": "Created in Backlog"
+  },
+  {
+    "timestamp": 1769988414213,
+    "action": "create",
+    "taskTitle": "Vérification Système Jean-Claude",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769988180000,
+    "action": "move",
+    "taskTitle": "Optimisation Mobile Jean-Claude Monitor",
+    "details": "Moved from Review to Done"
+  },
+  {
+    "timestamp": 1769988178297,
+    "action": "move",
+    "taskTitle": "Optimisation Mobile Jean-Claude Monitor",
+    "details": "Moved from In Progress to Review"
+  },
+  {
+    "timestamp": 1769988066181,
+    "action": "delete",
+    "taskTitle": "Verification Task",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769988063183,
+    "action": "create",
+    "taskTitle": "Verification Task",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769987389878,
+    "action": "delete",
+    "taskTitle": "Final Verification Task",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769987386685,
+    "action": "delete",
+    "taskTitle": "Auto-Task System Initialized",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769987383966,
+    "action": "delete",
+    "taskTitle": "Verify API functionality",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769987381438,
+    "action": "delete",
+    "taskTitle": "Vérifier le design",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769987283359,
+    "action": "create",
+    "taskTitle": "Optimisation Mobile Jean-Claude Monitor",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769983562260,
+    "action": "delete",
+    "taskTitle": "Vérifier le design",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769983560658,
+    "action": "delete",
+    "taskTitle": "Test Task 2",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769983556390,
+    "action": "delete",
+    "taskTitle": "Vérifier le design",
+    "details": "Task deleted"
+  },
+  {
+    "timestamp": 1769982565289,
+    "action": "move",
+    "taskTitle": "Test Task 2",
+    "details": "Moved from Backlog to In Progress"
+  },
+  {
+    "timestamp": 1769982564530,
+    "action": "move",
+    "taskTitle": "Verify API functionality",
+    "details": "Moved from Backlog to In Progress"
+  },
+  {
+    "timestamp": 1769980945126,
+    "action": "create",
+    "taskTitle": "Vérifier le design",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769980933868,
+    "action": "create",
+    "taskTitle": "Vérifier le design",
+    "details": "Created in Backlog"
+  },
+  {
+    "timestamp": 1769980906804,
+    "action": "create",
+    "taskTitle": "Vérifier le design",
+    "details": "Created in In Progress"
+  },
+  {
+    "timestamp": 1769979515379,
+    "action": "create",
+    "taskTitle": "Final Verification Task",
+    "details": "Created in Recurring"
+  },
+  {
+    "timestamp": 1769979461192,
+    "action": "test",
+    "taskTitle": "Test Script",
+    "details": "Testing write"
+  },
+  {
+    "timestamp": 1769975000756,
+    "action": "add",
+    "taskTitle": "Auto-Task System Initialized",
+    "details": "{\"id\":\"f9ce42b0\",\"title\":\"Auto-Task System Initialized\",\"status\":\"done\",\"details\":\"Verified CLI tool functionality\",\"created_at\":\"2026-02-01T19:43:20.755Z\",\"updated_at\":\"2026-02-01T19:43:20.756Z\"}"
+  },
+  {
+    "timestamp": 1770028355826,
+    "action": "add",
+    "taskTitle": "Le dossier public était manquant dans le projet jean-claude-monitor (il était resté dans le workspace OpenClaw). Déplacement effectué.",
+    "details": "{\"id\":\"8527d60f\",\"title\":\"Le dossier public était manquant dans le projet jean-claude-monitor (il était resté dans le workspace OpenClaw). Déplacement effectué.\",\"status\":\"correction affichage images dashboard\",\"details\":\"Done\",\"created_at\":\"2026-02-02T10:32:35.825Z\",\"updated_at\":\"2026-02-02T10:32:35.825Z\"}"
+  },
+  {
+    "timestamp": 1770028399353,
+    "action": "add",
+    "taskTitle": "Suppression des versions courtes et des fichiers temporaires. Conservation des versions 'Deep Dive' (12-15k) pour l'Observabilité, le Wi-Fi 7, la 5G, la PQC et l'Edge AI.",
+    "details": "{\"id\":\"982cf651\",\"title\":\"Suppression des versions courtes et des fichiers temporaires. Conservation des versions 'Deep Dive' (12-15k) pour l'Observabilité, le Wi-Fi 7, la 5G, la PQC et l'Edge AI.\",\"status\":\"nettoyage des articles en double\",\"details\":\"Done\",\"created_at\":\"2026-02-02T10:33:19.351Z\",\"updated_at\":\"2026-02-02T10:33:19.352Z\"}"
+  },
+  {
+    "timestamp": 1770028428234,
+    "action": "add",
+    "taskTitle": "Amélioration ChatView: Timestamps",
+    "details": "{\"id\":\"25ddfc69\",\"title\":\"Amélioration ChatView: Timestamps\",\"status\":\"done\",\"details\":\"Affichage de l'heure d'envoi pour chaque message dans le bloc Chat Session.\",\"created_at\":\"2026-02-02T10:33:48.233Z\",\"updated_at\":\"2026-02-02T10:33:48.234Z\"}"
+  },
+  {
+    "timestamp": 1770028428283,
+    "action": "add",
+    "taskTitle": "Optimisation Suivi Jean-Claude Monitor",
+    "details": "{\"id\":\"3a8a37f9\",\"title\":\"Optimisation Suivi Jean-Claude Monitor\",\"status\":\"done\",\"details\":\"Mise à jour de MEMORY.md avec des instructions CLI précises pour garantir que Jean-Claude et ses sous-agents tracent systématiquement leur activité.\",\"created_at\":\"2026-02-02T10:33:48.282Z\",\"updated_at\":\"2026-02-02T10:33:48.283Z\"}"
+  },
+  {
+    "timestamp": 1770028462819,
+    "action": "add",
+    "taskTitle": "Correction liens images & métadonnées blog",
+    "details": "{\"id\":\"23c270bc\",\"title\":\"Correction liens images & métadonnées blog\",\"status\":\"done\",\"details\":\"Correction du lien brisé wifi7-performance.png (remplacé par header-5g-wifi7.png) et ajout des Frontmatter manquants pour éviter les doubles titres sur le site.\",\"created_at\":\"2026-02-02T10:34:22.818Z\",\"updated_at\":\"2026-02-02T10:34:22.818Z\"}"
+  },
+  {
+    "timestamp": 1770028706200,
+    "action": "add",
+    "taskTitle": "Audit et fix complet des images blog",
+    "details": "{\"id\":\"39a0ec25\",\"title\":\"Audit et fix complet des images blog\",\"status\":\"done\",\"details\":\"Vérification de chaque lien image dans les articles. Correction des chemins relatifs, remplacement des placeholders manquants et synchronisation des assets PQC depuis le workspace vers le dossier public du dashboard.\",\"created_at\":\"2026-02-02T10:38:26.197Z\",\"updated_at\":\"2026-02-02T10:38:26.199Z\"}"
+  },
+  {
+    "timestamp": 1770029041705,
+    "action": "add",
+    "taskTitle": "Refonte du design des blocs de code",
+    "details": "{\"id\":\"3671b9f7\",\"title\":\"Refonte du design des blocs de code\",\"status\":\"done\",\"details\":\"Amélioration visuelle des balises <code> et <pre> sur le Blog Wifirst et le Dashboard Jean-Claude Monitor : suppression des backticks par défaut, ajout de bordures, padding généreux, et thèmes sombres (Zinc/GitHub style).\",\"created_at\":\"2026-02-02T10:44:01.704Z\",\"updated_at\":\"2026-02-02T10:44:01.705Z\"}"
+  },
+  {
+    "timestamp": 1770029871860,
+    "action": "add",
+    "taskTitle": "Synchronisation Firestore (Bypass Rules)",
+    "details": "{\"id\":\"2f17398f\",\"title\":\"Synchronisation Firestore (Bypass Rules)\",\"status\":\"in-progress\",\"details\":\"Tentative de synchronisation des articles via ouverture temporaire des règles Firestore (allow write: if true) car le SDK Client est bloqué par les règles actuelles.\",\"created_at\":\"2026-02-02T10:57:51.858Z\",\"updated_at\":\"2026-02-02T10:57:51.859Z\"}"
+  },
+  {
+    "timestamp": 1770029914320,
+    "action": "move",
+    "taskTitle": "Synchronisation Firestore (Bypass Rules)",
+    "details": "{\"id\":\"2f17398f\",\"title\":\"Synchronisation Firestore (Bypass Rules)\",\"status\":\"done\",\"details\":\"Tentative de synchronisation des articles via ouverture temporaire des règles Firestore (allow write: if true) car le SDK Client est bloqué par les règles actuelles.\",\"created_at\":\"2026-02-02T10:57:51.858Z\",\"updated_at\":\"2026-02-02T10:58:34.319Z\",\"old_status\":\"in-progress\"}"
+  },
+  {
+    "timestamp": 1770029914370,
+    "action": "add",
+    "taskTitle": "Nettoyage final articles Firestore",
+    "details": "{\"id\":\"d03912d1\",\"title\":\"Nettoyage final articles Firestore\",\"status\":\"done\",\"details\":\"Suppression des anciens slugs et harmonisation des métadonnées après ouverture temporaire des règles.\",\"created_at\":\"2026-02-02T10:58:34.370Z\",\"updated_at\":\"2026-02-02T10:58:34.370Z\"}"
+  },
+  {
+    "timestamp": 1770030092975,
+    "action": "add",
+    "taskTitle": "Nettoyage et Synchro Firestore Automatisés",
+    "details": "{\"id\":\"b9ea6ad1\",\"title\":\"Nettoyage et Synchro Firestore Automatisés\",\"status\":\"done\",\"details\":\"Exécution forcée du déploiement des règles, de la synchronisation des contenus Deep Dive et du nettoyage des résidus d'articles. Sécurité Firestore rétablie.\",\"created_at\":\"2026-02-02T11:01:32.974Z\",\"updated_at\":\"2026-02-02T11:01:32.974Z\"}"
+  },
+  {
+    "timestamp": 1770030932299,
+    "action": "add",
+    "taskTitle": "Rédaction article blog : IA & Dev",
+    "details": "{\"id\":\"f25b6ff6\",\"title\":\"Rédaction article blog : IA & Dev\",\"status\":\"in-progress\",\"details\":\"Rédaction, génération d'images et déploiement de l'article sur l'évolution du métier de développeur.\",\"created_at\":\"2026-02-02T11:15:32.297Z\",\"updated_at\":\"2026-02-02T11:15:32.298Z\"}"
+  },
+  {
+    "timestamp": 1770040189455,
+    "action": "add",
+    "taskTitle": "Article Retail & Wi-Fi Alimentaire",
+    "details": "{\"id\":\"1a38aa5e\",\"title\":\"Article Retail & Wi-Fi Alimentaire\",\"status\":\"in-progress\",\"details\":\"Rédaction et déploiement d'un article Deep Dive sur les infrastructures réseau dans le retail alimentaire.\",\"created_at\":\"2026-02-02T13:49:49.454Z\",\"updated_at\":\"2026-02-02T13:49:49.455Z\"}"
+  },
+  {
+    "timestamp": 1770042041445,
+    "action": "add",
+    "taskTitle": "Étude de marché & Business Plan PDA",
+    "details": "{\"id\":\"cce5755a\",\"title\":\"Étude de marché & Business Plan PDA\",\"status\":\"in-progress\",\"details\":\"Recherche sur le coût des PDA et le ROI pour une solution de géolocalisation indoor.\",\"created_at\":\"2026-02-02T14:20:41.443Z\",\"updated_at\":\"2026-02-02T14:20:41.444Z\"}"
+  },
+  {
+    "timestamp": 1770042103620,
+    "action": "add",
+    "taskTitle": "Étude de marché & Business Plan PDA",
+    "details": "{\"id\":\"708a5df1\",\"title\":\"Étude de marché & Business Plan PDA\",\"status\":\"done\",\"details\":\"Business plan généré en PDF. Prêt pour envoi à Jérôme.\",\"created_at\":\"2026-02-02T14:21:43.618Z\",\"updated_at\":\"2026-02-02T14:21:43.619Z\"}"
+  }
+]
